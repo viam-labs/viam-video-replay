@@ -3,7 +3,7 @@ module video-replay
 go 1.26.10
 
 require (
-	go.viam.com/rdk v1.17.0
+	go.viam.com/rdk v1.18.0
 	gocv.io/x/gocv v0.40.0
 )
 
